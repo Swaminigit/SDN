@@ -1,0 +1,106 @@
+Aim: 
+
+Implement IP SLA (IP Service Level Agreement) 
+
+Theory: 
+
+IP Service Level Agreement
+
+IP Service Level Agreement (IP SLA) is like a promise for your internet connection's 
+
+performance. It sets expectations on speed and reliability, making it easier to manage and fix 
+
+issues when needed
+
+Conclusion: The above practical Implementing the IP Service Level Agreement has been 
+
+Implemented Successfully
+
+###PRACTICAL-02##
+Aim: Configuring and Verifying Standard IPv4 ACLs Topology. 
+
+a) Set up the Topology and Initialize Devices. 
+
+b) Configure Devices and Verify Connectivity. 
+
+Theory: 
+
+Internet Protocol version 4 (IPv4)
+
+Internet Protocol version 4 (IPv4) is the fourth version of the Internet Protocol (IP). It is one 
+
+of the core protocols of internetworking methods in the Internet and other packet-switched 
+
+networks. IPv4 was first deployed for production on SATNET in 1982 and on the ARPANET 
+
+in January 1983. It is still used to route most Internet traffic today. 
+
+ACL (Access Control List) 
+
+An ACL (Access Control List) is a list of statements that are meant to either permit or deny 
+
+the movement of data from the network layer and above. They are used to filter traffic in our 
+
+networks as required by the security policy. 
+
+a) Set up the Topology and Initialize Devices. 
+
+Step 1: In this step we will first do basic IP configuration of the PC-A and PC-C 
+Step 2: 
+
+1. In this step in which we will do the basic configuration of the routers R1, R3, and ISP. 
+
+2. We will Configure f0/0 port of R1 for switch S1, set IPv4 Add and make that port ON. 
+
+3. Also, for R3 on port f0/0 for switch S2 and make it ON 
+
+4. And then we configure s0/0 port of R1 to s0/0 port of ISP router 
+
+5. In next configure s0/1 port of ISP router to R3 port s0/1 
+
+Note: clock rate of the all routers must be same 
+Step 3: 
+
+In this step, we will assign IP Add to router R1, R3, and ISP. Also, we set Loopback 
+
+interfaces here in all 3 routers. 
+
+1. Go to the R1->CLI 
+
+2. Enable router->configure terminal (int lo0) 
+
+3. Set IP Add -> no shut for port on 
+
+4. Exit 
+Step 4: Now in this step we will set VLAN interface Configuration of SWITCHs. 
+
+1. Enable switch 
+
+2. Configure terminal -> set VLAN interface 
+
+3. Set IP Add -> exit 
+
+4. Set default gateway -> then make again VLAN interface->no shut 
+
+5. Exit 
+Step 5: Now in this step we will set RIP routing Protocol. 
+
+For that we will go to RIP setting of R1, R2 and ISP. 
+
+1. Enable version 2 in all routers 
+
+2. Add Network Add into RIP tab 
+
+3. Do same for all routers
+
+Step 6: Now we will check the machines by running PING command in PC-A.
+
+Step 7: Set some Authentication settings in routers and switches.
+
+b) Configure Devices and Verify Connectivity. 
+
+Step 1: Here, we set some permission methods on R3 
+
+Step 2: We will check Target IP Add Operations On R1, R3. 
+
+
